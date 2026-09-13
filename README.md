@@ -48,11 +48,12 @@ ready to use.
   of pouring the distillate back over the residue and distilling again until
   it runs pure. Alchemists never got gold out of base metal; run cheap tokens
   through enough glass, though, and you genuinely do.
-- **[commit](./skills/commit/SKILL.md)** — Write git commit messages using
-  [Conventional Commits](https://www.conventionalcommits.org) with
-  [Gitmoji](https://gitmoji.dev): the standard `type(scope)!: description`
-  structure, but the type word (`feat`, `fix`, …) replaced by a single emoji
-  (✨, 🐛, …). Use when committing or writing commit messages.
+- **[commit](./skills/commit/SKILL.md)** — Write git commit messages that
+  strictly follow [Conventional Commits
+  v1.0.0](https://www.conventionalcommits.org/en/v1.0.0/): `type(scope)!:
+  description`, an optional body explaining why, and git-trailer footers for
+  breaking changes and issue references. Use when committing or writing commit
+  messages.
 - **[simple](./skills/simple/SKILL.md)** — Brief response mode. Answers get
   straight to the point in plain, grammatical English — no fluff, no narration,
   no hedging. Trigger with "simple", "be brief", or `/simple`.
