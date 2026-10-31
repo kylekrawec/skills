@@ -62,3 +62,9 @@ ready to use.
 - **[teach](./skills/teach/SKILL.md)** — Teach you a new skill or concept over
   multiple sessions, using a persistent per-topic workspace to track progress.
   Run with `/teach <topic>`.
+- **[work-on-ticket](./skills/work-on-ticket/SKILL.md)** — Pull a ticket from
+  your task manager and review it before writing any code: restate the problem,
+  pin down the contract, estimate the blast radius, and walk the edge cases.
+  The skill then assigns a risk tier from a keyword floor plus its own judgment,
+  and stops for your approval when the tier is above low. Trigger with
+  "work on ticket <id>".
