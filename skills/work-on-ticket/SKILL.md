@@ -111,6 +111,7 @@ Before writing code, describe how the change will be built:
   - Property-based tests (name the invariants)
   - Playwright tests (name the user flows)
   - Expected effect on CRAP score and mutation score
+- **Branch** — The base this ticket branches off and merges back into: the project's integration branch for a standalone ticket, or the long-lived branch of the larger piece of work it belongs to. Follow the project's naming for the ticket's branch (usually the ticket id plus a short description). If the base is unclear, it becomes a decision in Step 5.
 - **Rollback** — How to undo this if it goes wrong (revert only, or data/state cleanup needed?).
 
 ---
@@ -170,6 +171,7 @@ revise the plan before implementing.
 
 ## Step 6 — Build
 
+- Create the ticket's branch off the base from Step 4 before the first edit; its PR goes back into that same base.
 - Stay within the approved blast radius. If you need to touch something outside it, stop and ask — even on Low.
 - If the actual change grows well beyond the file estimate, stop and explain before continuing.
 - Write tests from the approved contract and edge cases, not from the implementation.
