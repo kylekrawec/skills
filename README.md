@@ -53,6 +53,11 @@ ready to use.
   [Gitmoji](https://gitmoji.dev): the standard `type(scope)!: description`
   structure, but the type word (`feat`, `fix`, …) replaced by a single emoji
   (✨, 🐛, …). Use when committing or writing commit messages.
+- **[rich-text-email](./skills/rich-text-email/SKILL.md)** — Draft an email
+  as Markdown and copy it as Rich Text that pastes cleanly into Outlook: real
+  bullets, bold and underlined headings, Arial 12, and spacing that survives
+  editing. Includes the copy script (macOS, needs `pandoc`) and the writing
+  and layout rules learned from Outlook's paste quirks.
 - **[simple](./skills/simple/SKILL.md)** — Brief response mode. Answers get
   straight to the point in plain, grammatical English — no fluff, no narration,
   no hedging. Trigger with "simple", "be brief", or `/simple`.
