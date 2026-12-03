@@ -40,8 +40,8 @@ The **draft** lives in one Markdown file, and the clipboard is only ever a copy 
 
 Outlook rewrites pasted lists, so the Markdown has to stay within what survives a paste.
 
-- **Section headings** are a paragraph of only bold, or bold and underlined, text: `**[Zoho access]{.underline}**`. The script puts one blank line above each heading and half a line below it.
-- **Bullets** with a bold lead-in: `- **Quote requests:** emailed to the dealer…`. Items without a full stop at the end are fine when they're fragments.
+- **Section headings** are a paragraph of only bold text: `**Zoho access**`. Underline one (`**[Zoho access]{.underline}**`) only when the user asks for it. The script spaces the email with empty lines, not margins: one between a heading and what follows it and between any two paragraphs or lists, and two above each heading to separate sections.
+- **Bullets** with a bold lead-in: `- **Quote requests:** emailed to the dealer…`. Items without a full stop at the end are fine when they're fragments. The script adds two thirds of a line below each bullet, like Outlook's "Add Space After Paragraph".
 - **Prefer unnumbered headings.** If sections must be numbered, each numbered item holds its heading, its paragraphs, then **at most one bullet list, last**. Indent its content four spaces. Outlook merges every list inside an item into one and pulls any text after a list above it, so split a section that needs two lists into two items.
-- **End on the sign-off** ("Thanks,"). The script leaves no space below it. A blank line between the sign-off and the signature is Outlook's own, not the draft's.
+- **End on the sign-off** ("Thanks,"). The script puts two empty lines above it and no space below it. A blank line between the sign-off and the signature is Outlook's own, not the draft's.
 - Straight apostrophes in the Markdown become curly ones in the copy.
